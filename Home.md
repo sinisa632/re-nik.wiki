@@ -1,7 +1,7 @@
 Welcome to the re-nik wiki!
 A B V G D Đ E Ž Z I J K L LJ M N NJ O P R S T Ć U F H C Č DŽ Š
 
-AA AB AV AG AD AĐ AE AŽ AZ AI AJ AK AL ALJ AM AN ANJ AO AP AR AS AT AĆ AU AF AH AC AČ ADŽ AŠ
+[AA](https://github.com/sinisa632/re-nik/wiki/AA) [AB](https://github.com/sinisa632/re-nik/wiki/AB) AV AG AD AĐ AE AŽ AZ AI AJ AK AL ALJ AM AN ANJ AO AP AR AS AT AĆ AU AF AH AC AČ ADŽ AŠ
 
 BA BB BV BG BD BĐ BE BŽ BZ BI BJ BK BL BLJ BM BN BNJ BO BP BR BS BT BĆ BU BF BH BC BČ BDŽ BŠ
 
