@@ -3,11 +3,11 @@ A B V G D Đ E Ž Z I J K L LJ M N NJ O P R S T Ć U F H C Č DŽ Š
 
 [AA](https://github.com/sinisa632/re-nik/wiki/AA) [AB](https://github.com/sinisa632/re-nik/wiki/AB) [AV](https://github.com/sinisa632/re-nik/wiki/AB) [AG](https://github.com/sinisa632/re-nik/wiki/AB) [AD](https://github.com/sinisa632/re-nik/wiki/AB) [AĐ](https://github.com/sinisa632/re-nik/wiki/AB) [AE](https://github.com/sinisa632/re-nik/wiki/AB) [AŽ](https://github.com/sinisa632/re-nik/wiki/AB) [AZ](https://github.com/sinisa632/re-nik/wiki/AB) [AI](https://github.com/sinisa632/re-nik/wiki/AB) [AJ](https://github.com/sinisa632/re-nik/wiki/AB) [AK](https://github.com/sinisa632/re-nik/wiki/AB) [AL](https://github.com/sinisa632/re-nik/wiki/AB) [ALJ](https://github.com/sinisa632/re-nik/wiki/AB) [AM](https://github.com/sinisa632/re-nik/wiki/AB) [AN](https://github.com/sinisa632/re-nik/wiki/AB) [ANJ](https://github.com/sinisa632/re-nik/wiki/AB) [AO](https://github.com/sinisa632/re-nik/wiki/AB) [AP](https://github.com/sinisa632/re-nik/wiki/AB) [AR](https://github.com/sinisa632/re-nik/wiki/AB) [AS](https://github.com/sinisa632/re-nik/wiki/AB) [AT](https://github.com/sinisa632/re-nik/wiki/AB) [AĆ](https://github.com/sinisa632/re-nik/wiki/AB) [AU](https://github.com/sinisa632/re-nik/wiki/AB) [AF](https://github.com/sinisa632/re-nik/wiki/AB) [AH](https://github.com/sinisa632/re-nik/wiki/AB) [AC](https://github.com/sinisa632/re-nik/wiki/AB) [AČ](https://github.com/sinisa632/re-nik/wiki/AB) [ADŽ](https://github.com/sinisa632/re-nik/wiki/AB) [AŠ](https://github.com/sinisa632/re-nik/wiki/AB)
 
-BA BB BV BG BD BĐ BE BŽ BZ BI BJ BK BL BLJ BM BN BNJ BO BP BR BS BT BĆ BU BF BH BC BČ BDŽ BŠ(https://github.com/sinisa632/re-nik/wiki/AB)
+[BA] [BB] [BV] [BG] [BD] [BĐ] [BE] [BŽ] [BZ] [BI] [BJ] [BK] [BL] [BLJ] [BM] [BN] [BNJ] [BO] [BP] [BR] [BS] [BT] [BĆ] [BU] [BF] [BH] [BC] [BČ] [BDŽ] BŠ(https://github.com/sinisa632/re-nik/wiki/AB)
 
-VA VB VV VG VD VĐ VE VŽ VZ VI VJ VK VL VLJ VM VN VNJ VO VP VR VS VT VĆ VU VF VH VC VČ VDŽ VŠ(https://github.com/sinisa632/re-nik/wiki/AB)
+[VA] [VB] [VV] [VG] [VD] [VĐ] [VE] [VŽ] [VZ] [VI] [VJ] [VK] [VL] [VLJ] [VM] [VN] [VNJ] [VO] [VP] [VR] [VS] [VT] [VĆ] [VU] [VF] [VH] [VC] [VČ] [VDŽ] [VŠ](https://github.com/sinisa632/re-nik/wiki/AB)
 
-GA GB GV GG GD GĐ GE GŽ GZ GI GJ GK GL GLJ GM GN GNJ GO GP GR GS GT GĆ GU GF GH GC GČ GDŽ GŠ(https://github.com/sinisa632/re-nik/wiki/AB)
+[GA] [GB] [GV] [GG] [GD] [GĐ] [GE] [GŽ] [GZ] [GI] [GJ] [GK] [GL] [GLJ] [GM] [GN] [GNJ] [GO] [GP] [GR] [GS] [GT] [GĆ] [GU] [GF] [GH] [GC] [GČ] [GDŽ] [GŠ](https://github.com/sinisa632/re-nik/wiki/AB)
 
 DA DB DV DG DD DĐ DE DŽ DZ DI DJ DK DL DLJ DM DN DNJ DO DP DR DS DT DĆ DU DF DH DC DČ DDŽ DŠ(https://github.com/sinisa632/re-nik/wiki/AB)
 
