@@ -1,0 +1,2 @@
+AB BA
+ABA
