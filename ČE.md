@@ -1,5 +1,5 @@
 ČE
-[E](https://github.com/sinisa632/re-nik/wiki/%C4%8CE)
+[E](https://github.com/sinisa632/re-nik/wiki/E)
 
 
 ČET
