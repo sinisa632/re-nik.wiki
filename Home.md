@@ -26,10 +26,10 @@ IA IB IV IG ID IĐ IE IŽ IZ II IJ IK IL ILJ IM IN INJ IO IP IR IS IT IĆ IU IF 
 JA JB JV JG JD JĐ JE JŽ JZ JI JJ JK JL JLJ JM JN JNJ JO JP JR JS JT JĆ JU JF JH JC JČ JDŽ JŠ(https://github.com/sinisa632/re-nik/wiki/AB)
 KA KB KV KG KD KĐ KE KŽ KZ KI KJ KK KL KLJ KM KN KNJ KO KP KR KS KT KĆ KU KF KH KC KČ KDŽ KŠ(https://github.com/sinisa632/re-nik/wiki/AB)
 LA LB LV LG LD LĐ LE LŽ LZ LI LJ LK LL LLJ LM LN LNJ LO LP LR LS LT LĆ LU LF LH LC LČ LDŽ LŠ(https://github.com/sinisa632/re-nik/wiki/AB)
-LJA LJB LJV LJG LJD LJĐ LJE LJŽ LJZ LJI LJJ LJK LJL LJLJ LJM LJN LJNJ LJO LJP LJR LJS LJT LJĆ LJU LJF LJH LJC LJČ LJDŽ LJŠ(https://github.com/sinisa632/re-nik/wiki/AB)
+[[LJA]] [[LJB]] [[LJV]] [[LJG]] [[LJD]] [[LJĐ LJE LJŽ LJZ LJI LJJ LJK LJL LJLJ LJM LJN LJNJ LJO LJP LJR LJS LJT LJĆ LJU LJF LJH LJC LJČ LJDŽ LJŠ(https://github.com/sinisa632/re-nik/wiki/AB)
 MA MB MV MG MD MĐ ME MŽ MZ MI MJ MK ML MLJ MM MN MNJ MO MP MR MS MT MĆ MU MF MH MC MČ MDŽ MŠ(https://github.com/sinisa632/re-nik/wiki/AB)
-NA NB NV NG ND NĐ NE NŽ NZ NI NJ NK NL NLJ NM NN NNJ NO NP NR NS NT NĆ NU NF NH NC NČ NDŽ NŠ(https://github.com/sinisa632/re-nik/wiki/AB)
-NJA NJB NJV NJG NJD NJĐ NJE NJŽ NJZ NJI NJJ NJK NJL NJLJ NJM NJN NJNJ NJO NJP NJR NJS NJT NJĆ NJU NJF NJH NJC NJČ NJDŽ NJŠ(https://github.com/sinisa632/re-nik/wiki/AB)
+[[NA]] [[NB]] [[NV]] [[NG]] [[ND]] [[NĐ]] [[NE]] [[NŽ]] [[NZ]] [[NI]] [[NJ]] [[NK]] [[NL]] [[NLJ]] [[NM]] [[NN]] [[NNJ]] [[NO]] [[NP]] [[NR]] [[NS]] [[NT NĆ]] [[NU]] [[NF]] [[NH]] [[NC]] [[NČ]] [[NDŽ]] [[NŠ]]
+[[NJA]] [[NJB NJV NJG NJD NJĐ NJE NJŽ NJZ NJI NJJ NJK NJL NJLJ NJM NJN NJNJ NJO NJP NJR NJS NJT NJĆ NJU NJF NJH NJC NJČ NJDŽ NJŠ(https://github.com/sinisa632/re-nik/wiki/AB)
 OA OB OV OG OD OĐ OE OŽ OZ OI OJ OK OL OLJ OM ON ONJ OO OP OR OS OT OĆ OU OF OH OC OČ ODŽ [OŠ](https://github.com/sinisa632/re-nik/wiki/AB)
 PA PB PV PG PD PĐ PE PŽ PZ PI PJ PK PL PLJ PM PN PNJ PO PP PR PS PT PĆ PU PF PH PC PČ PDŽ [PŠ](https://github.com/sinisa632/re-nik/wiki/AB)
 RA RB RV RG RD RĐ RE RŽ RZ RI RJ RK RL RLJ RM RN RNJ RO RP RR RS RT RĆ RU RF RH RC RČ RDŽ [RŠ](https://github.com/sinisa632/re-nik/wiki/AB)
