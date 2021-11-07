@@ -1,2 +1,2 @@
-AR RA
+[[AR]] [[RA]]
 ARA
