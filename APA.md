@@ -1,2 +1,2 @@
-AP PA
+[[AP]] [[PA]]
 APA
