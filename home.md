@@ -9,9 +9,9 @@
 
 [[AA]] [[AB]] [[AV]] [[AG]] [[AD]] [[AĐ]] [[AE]] [[AŽ]] [[AZ]] [[AI]] [[AJ]] [[AK]] [[AL]] [[ALJ]] [[AM]] [[AN]] [[ANJ]] [[AO]] [[AP]] [[AR]] [[AS]] [[AT]] [[AĆ]] [[AU]] [[AF]] [[AH]] [[AC]] [[AČ]] [[ADŽ]] [[AŠ]]
 
-[[BA]] [[BB]] [[BV]] [[BG]] [[BD]] [[BĐ]] [[BE]] [[BŽ]] [[BZ]] [BI](https://github.com/sinisa632/re-nik/wiki/BI) [BJ](https://github.com/sinisa632/re-nik/wiki/BJ) [BK](https://github.com/sinisa632/re-nik/wiki/BK) [BL](https://github.com/sinisa632/re-nik/wiki/BL) [BLJ](https://github.com/sinisa632/re-nik/wiki/BLJ) [BM](https://github.com/sinisa632/re-nik/wiki/BM) [BN](https://github.com/sinisa632/re-nik/wiki/BN) [[BNJ]](https://github.com/sinisa632/re-nik/wiki/BNJ) [BO](https://github.com/sinisa632/re-nik/wiki/BO) [BP](https://github.com/sinisa632/re-nik/wiki/BP) [[BR]] [[BS]] [[BT]] [[BĆ]] [[BU]] [[BF]] [[BH]] [[BC]] [[BČ]] [[BDŽ]] [[BŠ]]
+[[BA]] [[BB]] [[BV]] [[BG]] [[BD]] [[BĐ]] [[BE]] [[BŽ]] [[BZ]] [[BI]] [[BJ]] [[BK]] [[BL]] [[BLJ]] [[BM]] [[BN]] [[BNJ]] [[BO]] [[BP]] [[BR]] [[BS]] [[BT]] [[BĆ]] [[BU]] [[BF]] [[BH]] [[BC]] [[BČ]] [[BDŽ]] [[BŠ]]
 
-[VA](https://github.com/sinisa632/re-nik/wiki/V) [VB] [VV] [VG] [VD] [VĐ](https://github.com/sinisa632/re-nik/wiki/V) [VE](https://github.com/sinisa632/re-nik/wiki/V) [VŽ] [VZ](https://github.com/sinisa632/re-nik/wiki/V) [VI](https://github.com/sinisa632/re-nik/wiki/V) [VJ] [VK](https://github.com/sinisa632/re-nik/wiki/V) [VL](https://github.com/sinisa632/re-nik/wiki/V) [VLJ] [VM](https://github.com/sinisa632/re-nik/wiki/V) [VN](https://github.com/sinisa632/re-nik/wiki/V) [VNJ] [VO](https://github.com/sinisa632/re-nik/wiki/V) [VP](https://github.com/sinisa632/re-nik/wiki/V) [VR] [VS](https://github.com/sinisa632/re-nik/wiki/V) [VT](https://github.com/sinisa632/re-nik/wiki/V) [[VĆ]](https://github.com/sinisa632/re-nik/wiki/V) [VU](https://github.com/sinisa632/re-nik/wiki/V) [VF](https://github.com/sinisa632/re-nik/wiki/V) [[VH]] [[VC]] [[VČ]] [[VDŽ]] [[VŠ]]
+[[VA]] [[VB]] [[VV]] [[VG]] [[VD]] [[VĐ]]  [[VE]] [[VŽ]] [[VZ]] [[VI]] [[VJ]] [[VK]] [[VL]] [[VLJ]] [[VM]] [[VN]] [[VNJ]] [[VO]]  [[VP]] [[VR]] [[VS]][[VT]] [[VĆ]] [[VU]] [[VF]] [[VH]] [[VC]] [[VČ]] [[VDŽ]] [[VŠ]]
 
 [[GA]] [[GB]] [[GV]] [[GG]] [[GD]] [[GĐ]] [[GE]] [[GŽ]] [[GZ]] [[GI]] [[GJ]] [[GK]] [[GL]] [[GLJ]] [[GM]] [[GN]] [[GNJ]] [[GO]] [[GP]] [[GR]] [[GS]] [[GT]] [[GĆ]] [[GU]] [[GF]] [[GH]] [[GC]] [[GČ]] [[GDŽ]] [[GŠ]]
 
@@ -36,10 +36,10 @@ OA OB OV OG OD OĐ OE OŽ OZ OI OJ OK OL OLJ OM ON ONJ OO OP OR OS OT OĆ OU OF 
 PA PB PV PG PD PĐ PE PŽ PZ PI PJ PK PL PLJ PM PN PNJ PO PP PR PS PT PĆ PU PF PH PC PČ PDŽ [[PŠ]]
 RA RB RV RG RD RĐ RE RŽ RZ RI RJ RK RL RLJ RM RN RNJ RO RP RR RS RT RĆ RU RF RH RC RČ RDŽ [[RŠ]]
 SA SB SV SG SD SĐ SE SŽ SZ SI SJ SK SL SLJ SM SN SNJ SO SP SR SS ST SĆ SU SF SH SC SČ SDŽ [[SŠ]]
-TA TB TV TG TD TĐ TE TŽ TZ TI TJ TK TL TLJ TM TN TNJ TO TP TR TS TT TĆ TU TF TH TC TČ TDŽ [[TŠ]]
-ĆA ĆB ĆV ĆG ĆD ĆĐ ĆE ĆŽ ĆZ ĆI ĆJ ĆK ĆL ĆLJ ĆM ĆN ĆNJ ĆO ĆP ĆR ĆS ĆT ĆĆ ĆU ĆF ĆH ĆC ĆČ ĆDŽ [[ĆŠ]]
+TA TB TV TG TD TĐ TE TŽ TZ TI TJ TK TL TLJ TM TN TNJ TO [[TP]] [[TR]] [[TS]] [[TT]] [[TĆ]] [[TU]] [[TF]] [[TH]] [[TC]] [[TČ]] [[TDŽ]] [[TŠ]]
+[[ĆA]] [[ĆB]] [[ĆV]] [[ĆG]] [[ĆD]] [[ĆĐ]] [[ĆE]] [[ĆŽ]] [[ĆZ]] [[ĆI]] [[ĆJ]] [[ĆK]] [[ĆL]] [[ĆLJ]] [[ĆM]] [[ĆN]] [[ĆNJ]] [[ĆO]] [[ĆP]] [[ĆR]] [[ĆS]] [[ĆT]] [[ĆĆ]] [[ĆU]] [[ĆF]] [[ĆH]] [[ĆC]] [[ĆČ]] [[ĆDŽ]] [[ĆŠ]]
 
-UA UB UV UG UD UĐ UE UŽ UZ UI UJ UK UL ULJ UM UN UNJ UO UP UR US UT UĆ UU UF [[UH]] [[UC]] [[UČ]] [[UDŽ]] [[UŠ]]
+[[UA]] [[UB]] [[UV]] [[UG]] [[UD]] [[UĐ]] [[UE]] [[UŽ]] [[UZ]] [[UI]] [[UJ]] [[UK]] [[UL]] [[ULJ]] [[UM]] [[UN]] [[UNJ]] [[UO]] [[UP]] [[UR]] [[US]] [[UT]] [[UĆ]] [[UU]] [[UF]] [[UH]] [[UC]] [[UČ]] [[UDŽ]] [[UŠ]]
 FA FB FV FG FD FĐ FE FŽ FZ FI FJ FK FL FLJ FM FN FNJ FO FP FR FS FT FĆ FU FF [[FH]] [[FC]] [[FČ]] [[FDŽ]] [[FŠ]]
 HA HB HV HG HD HĐ HE HŽ HZ HI HJ HK HL HLJ HM HN HNJ HO [[HP]] [[HR]] [[HS]] [[HT]] [[HĆ]] [[HU]] [[HF]] [[HH]] [[HC]] [[HČ]] [[HDŽ]] [[HŠ]]
 [CA] CB CV CG CD CĐ CE CŽ CZ CI CJ CK CL CLJ CM CN CNJ CO CP CR CS CT CĆ CU CF CH CC CČ CDŽ [CŠ]
