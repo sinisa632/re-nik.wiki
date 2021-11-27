@@ -1,1 +1,1 @@
-[w](Mandarin Pinyin w)
+[w][[Mandarin Pinyin w]]
