@@ -1,4 +1,4 @@
-Cangjie · Four Corner · [[Pinyin]] · Jyutping · Zhuyin · Radical · Total Strokes
+[[Cangjie]] · [[Four Corner]] · [[Pinyin]] · [[Jyutping]] · [[Zhuyin]] · [[Radical]] · [[Total Strokes]]
 
 [[A]] - [[B]] - [[C]] - [[D]] - [[E]] - [[F]] - [[G]] - [[H]] - [[J]] - [[K]] - [[L]] - [[M]] - [[N]] - [[O]] - [[P]] - [[Q]] - [[R]] - [[S]] - [[T]] - [[W]] - [[X]] - [[Y]] - [[Z]]
 
