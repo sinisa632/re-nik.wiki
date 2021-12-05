@@ -1,79 +1,80 @@
-U+0E01 (3585)		ก	Lo
-(Other Letter)	Thai
-(Thai)	THAI CHARACTER KO KAI
-U+0E02 (3586)		ข	Lo
+|1|2|3|4|5|
+|---|---|---|---|---|
+|U+0E01 ([[3585]])|		[[ก]]|	Lo|	Thai||
+|||(Other Letter)|(Thai)	|THAI CHARACTER KO KAI|
+U+0E02 ([[3586])		[[ข]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER KHO KHAI
-U+0E03 (3587)		ฃ	Lo
+U+0E03 (3587)		[[ฃ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER KHO KHUAT
-U+0E04 (3588)		ค	Lo
+U+0E04 (3588)		[[ค]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER KHO KHWAI
-U+0E05 (3589)		ฅ	Lo
+U+0E05 (3589)		[[ฅ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER KHO KHON
-U+0E06 (3590)		ฆ	Lo
+U+0E06 (3590)		[[ฆ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER KHO RAKHANG
-U+0E07 (3591)		ง	Lo
+U+0E07 (3591)		[[ง]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER NGO NGU
-U+0E08 (3592)		จ	Lo
+U+0E08 (3592)		[[จ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER CHO CHAN
-U+0E09 (3593)		ฉ	Lo
+U+0E09 (3593)		[[ฉ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER CHO CHING
-U+0E0A (3594)		ช	Lo
+U+0E0A (3594)		[[ช]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER CHO CHANG
-U+0E0B (3595)		ซ	Lo
+U+0E0B (3595)		[[ซ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER SO SO
-U+0E0C (3596)		ฌ	Lo
+U+0E0C (3596)		[[ฌ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER CHO CHOE
-U+0E0D (3597)		ญ	Lo
+U+0E0D (3597)		[[ญ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER YO YING
-U+0E0E (3598)		ฎ	Lo
+U+0E0E (3598)		[[ฎ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER DO CHADA
-U+0E0F (3599)		ฏ	Lo
+U+0E0F (3599)		[[ฏ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER TO PATAK
-U+0E10 (3600)		ฐ	Lo
+U+0E10 (3600)		[[ฐ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER THO THAN
-U+0E11 (3601)		ฑ	Lo
+U+0E11 (3601)		[[ฑ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER THO NANGMONTHO
-U+0E12 (3602)		ฒ	Lo
+U+0E12 (3602)		[[ฒ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER THO PHUTHAO
-U+0E13 (3603)		ณ	Lo
+U+0E13 (3603)		[[ณ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER NO NEN
-U+0E14 (3604)		ด	Lo
+U+0E14 (3604)		[[ด]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER DO DEK
-U+0E15 (3605)		ต	Lo
+U+0E15 (3605)		[[ต]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER TO TAO
-U+0E16 (3606)		ถ	Lo
+U+0E16 (3606)		[[ถ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER THO THUNG
-U+0E17 (3607)		ท	Lo
+U+0E17 (3607)		[[ท]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER THO THAHAN
-U+0E18 (3608)		ธ	Lo
+U+0E18 (3608)		[[ธ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER THO THONG
-U+0E19 (3609)		น	Lo
+[[U+0E19]] ([[3609]])		[[น]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER NO NU
-U+0E1A (3610)		บ	Lo
+U+0E1A ([[3610]])		[[บ]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER BO BAIMAI
 U+0E1B (3611)		ป	Lo
