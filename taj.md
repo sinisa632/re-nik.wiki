@@ -103,4 +103,4 @@ Symbol	Name	IPA	Royal	Variants	Similar Sound
 ฦๅ	lo lue (long) *	lɯː	[[lue]]	[[lu]]	
 * These are semi-vowels or diphthongs written with consonant symbols.
 
-** Only 20 Thai words use sara ai mai muan ([[ใ]). Other words use one of the /ɑj/ variants.
+** Only 20 Thai words use sara ai mai muan ([[ใ]]). Other words use one of the /ɑj/ variants.
