@@ -100,7 +100,7 @@ Symbol	Name	IPA	Royal	Variants	Similar Sound
 ฤ	ro rue (short) *	rɯ	rue	ru, ri	ri in "[[Krishna]]"
 ฤๅ	ro rue (long) *	rɯː	rue	ruu	
 ฦ	lo lue (short) *	lɯ	lue	lu, li	li in "[[Lima]]"
-ฦๅ	lo lue (long) *	lɯː	lue	lu	
+ฦๅ	lo lue (long) *	lɯː	[[lue]]	[[lu]]	
 * These are semi-vowels or diphthongs written with consonant symbols.
 
-** Only 20 Thai words use sara ai mai muan (ใ). Other words use one of the /ɑj/ variants.
+** Only 20 Thai words use sara ai mai muan ([[ใ]). Other words use one of the /ɑj/ variants.
