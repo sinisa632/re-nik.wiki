@@ -2,7 +2,7 @@
 |---|---|---|---|---|
 |U+0E01 ([[3585]])|		[[ก]]|	Lo|	Thai||
 |||(Other Letter)|(Thai)	|THAI CHARACTER KO KAI|
-U+0E02 ([[3586])		[[ข]]	Lo
+U+0E02 ([[3586]])		[[ข]]	Lo
 (Other Letter)	Thai
 (Thai)	THAI CHARACTER KHO KHAI
 U+0E03 (3587)		[[ฃ]]	Lo
