@@ -1,3 +1,3 @@
-IS SM
+[[IS]] [[SM]]
 
-ISM
+[ISM](https://github.com/sinisa632/nsp001/wiki/ISM)
