@@ -1,3 +1,3 @@
-VE ET
+[[VE]] [[ET]]
 
-VET
+[VET](https://github.com/sinisa632/nsp001/wiki/VET)
